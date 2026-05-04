@@ -1,0 +1,6 @@
+{
+  "lintCommand": "true",
+  "testCommand": "true",
+  "autoFix": false,
+  "_comment": "Docs-only repo (markdown skill + plugin manifest). No executable code to lint or test. Plugin manifest is validated separately via `claude plugin validate .`."
+}
