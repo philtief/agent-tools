@@ -6,6 +6,7 @@
     "name": "Philipp Tiefenbacher"
   },
   "homepage": "https://github.com/philtief/agent-tools",
+  "license": "Apache-2.0",
   "keywords": [
     "claude-code",
     "skill",

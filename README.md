@@ -62,4 +62,4 @@ claude plugin validate /path/to/agent-tools
 
 ## License
 
-MIT.
+Apache 2.0. See [LICENSE](LICENSE).
